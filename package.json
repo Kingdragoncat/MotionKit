@@ -1,0 +1,25 @@
+{
+  "name": "motionkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A modern, flexible animation + UI component library for React using Framer Motion",
+  "keywords": ["react", "framer-motion", "animation", "components", "ui", "typescript"],
+  "author": "Your Name",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "docs:dev": "npm run dev --workspace=packages/docs",
+    "docs:build": "npm run build --workspace=packages/docs"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.6.3"
+  },
+  "packageManager": "npm@10.0.0"
+}
